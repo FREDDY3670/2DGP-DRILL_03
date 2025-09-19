@@ -59,5 +59,10 @@ while(True):
         cx = 405
         cy = 325
         r = 235
+        radian = math.radians(angle)
+        x = cx + r * math.cos(radian)
+        y = cy + r * math.sin(radian)
+        angle = angle - 5
+        delay(0.05)
     clear_canvas_now()
 close_canvas()
