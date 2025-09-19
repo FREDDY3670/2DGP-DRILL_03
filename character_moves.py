@@ -10,7 +10,12 @@ y = 90
 triangle = False
 circle = False
 
-character.draw_now(x,y)
-grass.draw_now(400, 30)
-delay(0.5)
+while(True):
+    character.draw_now(x,y)
+    grass.draw_now(400, 30)
+    if not triangle and not circle:
+        if (x <= 790 and y == 90):
+            x = x + 2
+            delay(0.01)
+    clear_canvas_now()
 close_canvas()
