@@ -8,6 +8,7 @@ character = load_image('character.png')
 x = 400
 y = 90
 triangle_move = 1
+angle = 450
 triangle = False
 circle = False
 
@@ -54,5 +55,9 @@ while(True):
                 triangle_move = 1
             x += 2
             delay(0.01)
+    elif not triangle and circle:
+        cx = 405
+        cy = 325
+        r = 235
     clear_canvas_now()
 close_canvas()
