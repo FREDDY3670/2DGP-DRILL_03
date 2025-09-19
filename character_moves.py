@@ -17,5 +17,8 @@ while(True):
         if (x <= 790 and y == 90):
             x = x + 2
             delay(0.01)
+        if (x == 790 and y <= 560):
+            y = y + 2
+            delay(0.01)
     clear_canvas_now()
 close_canvas()
