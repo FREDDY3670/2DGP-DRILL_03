@@ -30,6 +30,10 @@ while(True):
             y = y - 2
             delay(0.01)
     elif triangle and not circle:
-
+        if (triangle_move == 1):
+            if (x >= 790):
+                triangle_move = 2
+            x += 2
+            delay(0.01)
     clear_canvas_now()
 close_canvas()
