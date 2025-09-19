@@ -16,6 +16,8 @@ while(True):
     if not triangle and not circle:
         if (x <= 790 and y == 90):
             x = x + 2
+            if (x == 400 and y == 90):
+                triangle = True
             delay(0.01)
         if (x == 790 and y <= 560):
             y = y + 2
