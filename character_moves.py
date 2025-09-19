@@ -47,5 +47,12 @@ while(True):
             x -= 1.65
             y -= 2
             delay(0.01)
+        elif (triangle_move == 4):
+            if (x >= 400):
+                triangle = False
+                circle = True
+                triangle_move = 1
+            x += 2
+            delay(0.01)
     clear_canvas_now()
 close_canvas()
