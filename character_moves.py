@@ -7,6 +7,7 @@ grass = load_image('grass.png')
 character = load_image('character.png')
 x = 400
 y = 90
+triangle_move = 1
 triangle = False
 circle = False
 
@@ -28,5 +29,7 @@ while(True):
         if (x == 20 and y >= 90):
             y = y - 2
             delay(0.01)
+    elif triangle and not circle:
+
     clear_canvas_now()
 close_canvas()
