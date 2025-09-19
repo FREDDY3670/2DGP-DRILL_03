@@ -35,5 +35,11 @@ while(True):
                 triangle_move = 2
             x += 2
             delay(0.01)
+        elif (triangle_move == 2):
+            if (y >= 560):
+                triangle_move = 3
+            x -= 1.65
+            y += 2
+            delay(0.01)
     clear_canvas_now()
 close_canvas()
