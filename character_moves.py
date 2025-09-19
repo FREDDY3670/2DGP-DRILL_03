@@ -56,13 +56,18 @@ while(True):
             x += 2
             delay(0.01)
     elif not triangle and circle:
-        cx = 405
-        cy = 325
-        r = 235
-        radian = math.radians(angle)
-        x = cx + r * math.cos(radian)
-        y = cy + r * math.sin(radian)
-        angle = angle - 5
-        delay(0.05)
+        if angle <= 90:
+            circle = False
+            x,y = 400,90
+            angle = 450
+        else:
+            cx = 405
+            cy = 325
+            r = 235
+            radian = math.radians(angle)
+            x = cx + r * math.cos(radian)
+            y = cy + r * math.sin(radian)
+            angle = angle - 5
+            delay(0.05)
     clear_canvas_now()
 close_canvas()
